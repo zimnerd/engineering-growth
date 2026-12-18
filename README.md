@@ -16,7 +16,7 @@ This repository documents my development toward broader full-stack, software arc
 |---|---|---|
 | Native iOS | Swift, SwiftUI, concurrency, native architecture and testing | Primary |
 | Full-Stack | React, Next.js, NestJS, APIs, databases and modern application patterns | Secondary |
-| AI Engineering | Python, LLM applications, RAG, agents, evaluation and security | Developing |
+| AI Engineering | LLM applications, retrieval, evaluation and security | Next, after the current Native iOS cycle |
 | Software Architecture | Design patterns, distributed systems, scalability and reliability | Continuous |
 
 These priorities describe my development plan, not a claim of equal proficiency across all technologies.
@@ -58,6 +58,16 @@ My initial learning cycle focuses on:
 - Persistence, testing, security and performance
 
 **Learning commitment:** Six baseline hours per week, with up to two additional hours when available.
+
+## Next Focus: Applied AI Engineering
+
+Start after the current native iOS learning cycle. Swift/SwiftUI remains the active priority and its weekly learning commitment is unchanged.
+
+- Begin with Unit 1 of the [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction), then use its evaluation and observability bonus while building. Use [Chapter 1 of the LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) as a reference, not a second curriculum.
+- Build [AI-001: an Angular rota-policy assistant](https://github.com/zimnerd/engineering-growth/issues/3) using synthetic documents only. It should cite its sources, decline unsupported answers, and report repeatable evaluation results, latency and cost.
+- Save the [MCP Course](https://huggingface.co/learn/mcp-course/unit0/introduction) for a real external-tool need. [Harvard CS50 AI](https://cs50.harvard.edu/ai/) is optional foundations study. Neither is required for version one.
+
+Use AI as a tutor and reviewer. Keep delivery evidence separate from independently demonstrated mastery.
 
 ## Projects and Evidence
 
