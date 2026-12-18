@@ -84,6 +84,8 @@ As work is completed, it will link to:
 
 Project completion and verification statuses will be stated explicitly. Planned work will not be presented as completed work.
 
+For optional systems-design reading and a payout-retry exercise, see [Architecture reading notes](docs/architecture-reading-notes.md).
+
 ## Engineering Principles
 
 - Prioritise understanding over memorisation.
